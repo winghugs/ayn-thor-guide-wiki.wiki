@@ -4,6 +4,7 @@ This is more of a quick reference for folks who have a bit of experience. If you
 
 ## Obtainium
 Download and install Obtainium - https://github.com/ImranR98/Obtainium/releases
+
 Obtainium is how you can get a bunch of emulators and tools - you don't have to use the google play store ever and can keep everything up to date very easily.
 Grab the dual screen pack here: https://github.com/RJNY/Obtainium-Emulation-Pack/releases -
 this will populate the list with everything you need.
