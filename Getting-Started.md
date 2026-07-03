@@ -4,8 +4,7 @@ This is more of a quick reference for folks who have a bit of experience. If you
 
 ## Obtainium
 Download and install Obtainium - https://github.com/ImranR98/Obtainium/releases
-Obtainium is how you can get a bunch of emulators and tools - you don't
-have to use the google play store ever and can keep everything up to date very easily.
+Obtainium is how you can get a bunch of emulators and tools - you don't have to use the google play store ever and can keep everything up to date very easily.
 Grab the dual screen pack here: https://github.com/RJNY/Obtainium-Emulation-Pack/releases -
 this will populate the list with everything you need.
 
@@ -48,8 +47,7 @@ The tutorial will take you through everything. Y on the menu is your option butt
 Start > Cocoon settings for themes. There's a lot to play with, it's all pretty self explanatory - just
 look around the options.
 
-You can use the Steam-Shortcut-Generator app here to get steam games into cocoon:
-https://github.com/NaviVani-dev/Steam-Shortcut-Generator/releases
+You can use the Steam-Shortcut-Generator app here to get steam games into cocoon: https://github.com/NaviVani-dev/Steam-Shortcut-Generator/releases
 GameNative has an "export to frontend" button that I would also also recommend.
 
 If you want a far more minimal launcher that both just kinda does everything for you and is very snappy, I really like beacon (which is in the play store) - you'd wanna use mjolnir and jarngreipr for bottom screen launcher should you go this route.
