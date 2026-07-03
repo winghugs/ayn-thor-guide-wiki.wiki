@@ -6,21 +6,20 @@ _This will not work through the steam version, you will need to add it as a cust
 * In GameNative, tap the + icon at the top right to add a custom game, and choose your FFXIV game folder. The folder you select should have "game" and "boot" in it.
 * Edit the container
 * Set the exe to ffxivboot64.exe. You can use these settings:
-
-Proton: Proton 10 arm
-Resolution: 720p
-Steam Type: Ultra Light
-Graphics Driver: Wrapper v2
-Driver Version: turnip26.2.0_R4
-Display Renderer: SurfaceFlinger
-Compatibility Mode: Off
-DXVK Version: 2.7.1-1-gplasync-0
-FEXCore Version: 2605
-Box64 Version: 0.4.2
-Box64 Preset: Performance
-FEXCore Preset: Extreme
-Video Memory Size: 4096
-MESA_SHADER_CACHE_MAX_SIZE: 2048
+  * Proton: Proton 10 arm
+  * Resolution: 720p
+  * Steam Type: Ultra Light
+  * Graphics Driver: Wrapper v2
+  * Driver Version: turnip26.2.0_R4
+  * Display Renderer: SurfaceFlinger
+  * Compatibility Mode: Off
+  * DXVK Version: 2.7.1-1-gplasync-0
+  * FEXCore Version: 2605
+  * Box64 Version: 0.4.2
+  * Box64 Preset: Performance
+  * FEXCore Preset: Extreme
+  * Video Memory Size: 4096
+  * MESA_SHADER_CACHE_MAX_SIZE: 2048
 
 And that's it! Game should launch. If you want mods or autologin, keep going.
 
