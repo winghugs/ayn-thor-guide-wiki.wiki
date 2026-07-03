@@ -26,3 +26,9 @@ I tore out the rubber tip of the capacitive stylus.
 Because pens are capacitive you will need to link the metal on the tip with the body of the pen itself. You don't *need* glue if you printed the pen nub, but it's good to hold things in place regardless. I stuffed aluminum foil into the hole while the pen was not extended - you don't need very much. I then stuck the nub in, and pressed the pen tip into the nub until it was properly stuck. The tip makes contact with the foil which makes contact with the outer shell which makes contact with your hand - and it should work. Do some tests to ensure it works just fine before adding any kind of glue.
 
 This gives you a telescopic disc tip pen that comes with a little holder. Neat!
+
+## Trigger Mods
+
+The only triggers I've found worth using that don't slip off in two seconds are these here: https://retronautgaming.gumroad.com/
+
+There are a lot on etsy, I have not tested any and have always just 3d printed my own.
