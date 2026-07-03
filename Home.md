@@ -1,1 +1,1 @@
-Welcome to the ayn-thor-guide-wiki wiki!
+If you're just looking for the starting guide, that's here: https://github.com/winghugs/ayn-thor-guide-wiki/wiki/Getting-Started
