@@ -35,11 +35,8 @@ Other nifty stuff:
 * EmuLnk - (used with retroarch) Reads the memory in the game you're playing to give you a bottom screen HUD. Is used for like, maps, pokemon, whatever. Really cool, just haven't messed with it.
 
 ## Speaker Quality Improvement
-Grab OTPTweaks from Obtanium and install JamesDSP from there. Grab the audio fix rar from
-here: https://github.com/ItsRetroPup/AYN-Thor-Tweaks/releases and apply it in in JamesDSP. It
-will show up in the drop down menu to enable, and you'll want to disable it when you're using
-headphones.
-
+ThorTune allows much easier speaker quality setup: https://github.com/androosio/thortune
+I would recommend adding JamesDSP as a toggle on the drop down notifications for quick switching on and off for bluetooth/headphones.
 
 ## Frontend Setup
 I highly recommend Cocoon. I have not found anything nearly as feature rich and able to do everything you could want.
