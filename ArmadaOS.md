@@ -101,7 +101,7 @@ You may be familiar with the JamesDSP eq preset that is popular among Thor owner
 #### Android-Specific Dual Screen Ports
 While it would be best to encourage the devs of these projects to compile for Linux as well as Android, some dual screen Android ports work via Valve's Lepton and Virtudude's dual screen version of it. At the time of writing, this is only available in the preview branch, and you can add dual screen ports by simply using the Armada Store's "Add a non-steam game" and selecting the downloaded APK.
 
-Ports that are currently working include Project Picori/Minish Cap, and Dusklight DS. More will likely be available as Lepton improves.
+Ports that are currently working include Project Picori/Minish Cap, and Dusklight DS - many are untested and you can give them a shot. More will likely be available as Lepton improves.
 
 #### Waydroid
 Waydroid is a virtualized Android environment that allows you to install various Android apps via APKs or the Google App Store (or FDroid or Aurora Store / etc)
