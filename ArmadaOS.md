@@ -1,6 +1,6 @@
 ArmadaOS is a SteamOS-like Linux based operating system, utilizing Valve and that communities' work on Proton, FEX, and other ARM layers to allow for a seemless Steam Deck-like experience - with the added benefit of use of a second screen while in gaming mode for chat apps/browsers/file management/terminal/etc.
  
-## Pros and Cons list
+## Pros and Cons list compared to Android
 
 **Pros**
 * Significant responsiveness improvements over Android (input lag)
