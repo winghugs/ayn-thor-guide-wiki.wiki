@@ -20,7 +20,7 @@ ArmadaOS is a SteamOS-like Linux based operating system, utilizing Valve and tha
 * Can run Linux native games
 * Full SteamInput support
 * Can use more specialized proton versions
-* Familiar to those with a Steam Deck
+* Familiar to those with a Steam Deck - options like EmuDeck make setup fairly easy. 
 * Easier battery management (I get better battery life)
 
 **Cons**
@@ -29,7 +29,6 @@ ArmadaOS is a SteamOS-like Linux based operating system, utilizing Valve and tha
 * Configuration and setup is better done with a keyboard in desktop mode
 * Android-specific ports aren't very usable (Lepton is still in its infancy)
 * Less mature on-screen keyboard options
-* EmuDeck isn't out yet, Steam Rom Manager might be unfamiliar to some
 * Desktop emulators are more of a pain to configure on the fly.
 * Requires a lot of setup for additional utility
 * No flashy Android launchers
@@ -84,7 +83,9 @@ MelonDS requires a bit of massaging to be comfortable. All of the settings do wo
 For the remaining emulators, setup is identical to the Steam Deck.
 
 #### Getting games into GameMode
-The Armada Store has a software called "Steam Rom Manager" which allows you to add your roms to GameMode in bulk. The roms will then show up per system in the "Collections" tab, complete with art.
+If you're a fan of EmuDeck, it has an Armada release: https://www.patreon.com/dragoonDorise/posts/armadaos-here-we-170880729
+
+Alternatively, the Armada Store has a software called "Steam Rom Manager" which allows you to add your roms to GameMode in bulk. The roms will then show up per system in the "Collections" tab, complete with art.
 
 You will need to set up Steam Rom Manager via Desktop mode. A "parser" is needed per system, and SRM comes with an abundance of pre-set parsers that allow you to automatically have the options selected for you, if you just pick the game folder. You can find more information here: https://steamgriddb.github.io/steam-rom-manager/
 
