@@ -99,12 +99,14 @@ You will need to set up Steam Rom Manager via Desktop mode. A "parser" is needed
 For anything installed by the Armada Store, the executables will be in "~/Applications/"
 
 #### Eden
-As of time of writing, the current Eden release ARM builds are broken and a custom version of Eden is needed to emulate switch games. A link to the build is passed around in the Armada and AYN Discords, I cannot host it here.
+Eden Stable for ARM Linux does not currently launch games - you will need to use the PGO version of Eden Nightly, which can be found here: https://git.eden-emu.dev/eden-ci/nightly/releases
 
 ### Android *Stuff*
 
 #### Speaker Fix
-You may be familiar with the JamesDSP eq preset that is popular among Thor owners - installed by software like OTPTweaks and ThorTune. A community member (me) has created an automated installer that both applies the preset and keeps it "hands off" - meaning if you're not using the speakers, you no longer need to toggle JamesDSP off manually. That fix can be applied by running the install command here: https://github.com/winghugs/thor-armada-audio-fix
+You may be familiar with the JamesDSP eq preset that is popular among Thor owners - installed by software like OTPTweaks and ThorTune. A community member has created an automated installer that both applies the preset and keeps it "hands off" - meaning if you're not using the speakers, you no longer need to toggle JamesDSP off manually. That fix can be applied by running the install command listed on this page: https://github.com/winghugs/thor-armada-audio-fix
+
+Note that this can cause some frequencies to peak the speakers slightly.
 
 #### Android-Specific Dual Screen Ports
 While it would be best to encourage the devs of these projects to compile for Linux as well as Android, some dual screen Android ports work via Valve's Lepton and Virtudude's dual screen version of it. At the time of writing, this is only available in the preview branch, and you can add dual screen ports by simply using the Armada Store's "Add a non-steam game" and selecting the downloaded APK.
