@@ -61,7 +61,6 @@ Decky has an enormous plugin ecosystem with a lot of very wonderful features. So
 * Various music management options (I use Museck for my Navidrome server)
 * Pause Games for the ability to halt games even when they do not have a pause feature
 * Volume Mixer for adjusting volume per-program
-* [Steamcord](https://github.com/Necrosiak/Steamcord) (this requires a manual install) for Discord chat, streaming, and calls in GameMode without using the bottom screen. To stream, set resolution and FPS down in quality until the stream works. *WARNING: Use of third party clients is against Discord's Terms of Service and theoretically can get you banned*
 
 You can install the majority of these plugins from the Plugin Store included in Decky.
 
@@ -75,6 +74,14 @@ Armada comes ready-to-use out of the box for steam games specifically, but presu
 Armada includes two ways to install software: the Armada Store and Bazaar. The Armada Store contains every emulator you could want (excluding Eden) and some additional utility software. Bazaar is a general flatpak installer, where you can install things like Syncthing, Vesktop, Angelfish, etc.
 
 It is generally recommended to install software from the armada store if it exists there instead of installing it from Bazaar, as some software includes modifications for dual screen or Armada specifically.
+
+### Discord
+
+You can launch Discord on the bottom screen for general chatting by using the "bottom screen" toggle in the Armada Control decky plugin and launching Vesktop/Webcord.
+
+For streaming in game mode - make sure you have Vesktop installed as a non-steam game. You just need to set the environment variable `ENABLE_GAMESCOPE_WSI` to `0` - you can do this by either putting `ENABLE_GAMESCOPE_WSI=0` in your launch commands, or you can set a global environment variable to automatically apply it to anything you run in Armada Control.
+In the default profile, scroll down to environment tap "add custom variable." The variable is `ENABLE_GAMESCOPE_WSI` and value is `0`.
+From there, just launch Vesktop as a non-steam game. When you join the call, you should be able to select the game screen. You may need to refresh the audio sources to get the game's audio to pop up in the list. 
 
 ### Emulation
 
